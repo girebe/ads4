@@ -120,20 +120,6 @@ DFS from 0: 0 1 3 7 4 2 5 8 6 9
 
 ---
 
-## E. Screenshots
-
-> Add screenshots from your terminal here after running the project.
-
-**Graph structure output** — `small.printGraph()`
-
-**BFS traversal output** — `BFS from 0: 0 1 2 3 4 5 6 7 8 9`
-
-**DFS traversal output** — `DFS from 0: 0 1 3 7 4 2 5 8 6 9`
-
-**Performance table** — output from `exp.printResults()`
-
----
-
 ## F. Reflection
 
 Working on this assignment gave me a hands-on understanding of how graph traversal algorithms differ in both behavior and real-world use. Before this, BFS and DFS felt like abstract concepts, but implementing them with an explicit queue and stack made their mechanics very clear. The key insight is that the only structural difference between the two is the data structure used — a queue produces level-by-level exploration, a stack produces depth-first diving.
